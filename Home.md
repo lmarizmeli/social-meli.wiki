@@ -1,3 +1,5 @@
+# Arquitetura
+
 # Organização de arquivos
 
 * `entities` - Entidades do banco de dados JPA;
@@ -8,3 +10,8 @@
 * `dtos` - Objetos associados às saídas de dados;
 * `repositories` - Serviços para abstração do acesso aos dados;
 * `config` - Classes de configuração relacionadas ao framework;
+
+## Banco de Dados
+Estamos utilizando H2(banco em memória SQL), utilizando JPA para acessar os dados, e também para geração de schema do banco.
+
+
