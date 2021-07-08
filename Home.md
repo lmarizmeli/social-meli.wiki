@@ -15,3 +15,8 @@
 Estamos utilizando H2(banco em memória SQL), utilizando JPA para acessar os dados, e também para geração de schema do banco.
 
 
+
+## Possíveis Melhorias
+
+- `ProductsService:: getPostsFromFollowedSellers ` - Utilizar streams  
+
